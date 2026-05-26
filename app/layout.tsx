@@ -106,7 +106,7 @@ export default function RootLayout({
   return (
     <html lang="en" suppressHydrationWarning>
       <body
-        className={`${geistSans.variable} ${geistMono.variable} ${GeistPixelCircle.variable} bg-secondary font-sans antialiased`}
+        className={`${geistSans.variable} ${geistMono.variable} ${GeistPixelCircle.variable} bg-background font-sans antialiased`}
       >
         <ThemeProvider
           attribute="class"
